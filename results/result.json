@@ -1,0 +1,17 @@
+{
+ "name": "uab_mcd",
+ "group": "UNSUP_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, target accuracy above the source-only model",
+ "metric": "target test accuracy",
+ "value": 0.5447,
+ "chance": 0.0278,
+ "first10_loss": 0.89625,
+ "last10_loss": 0.08392,
+ "gpu_h": 0.025,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-26 06:59",
+ "notes": "MCD (Saito et al. 2018): two classifiers; per iteration A) source CE, B) classifiers maximise their L1 discrepancy on target while keeping source CE, C) feature extractor minimises it (4 times); source 26716 labelled, target 26716 unlabelled corrupted, test 6699; 3000 steps, source-only reference with the same budget; seed 777"
+}
